@@ -32,3 +32,4 @@
 * Search Bar feature and functionality.
 * Messaging option, users can communicate with product owners with questions.
 * AWS for photo implementation.
+* Past Orders/Reorder, Users should be able to view their past orders.
