@@ -74,7 +74,7 @@
 
 ## Shopping Cart
 
-* Reviews
+## Reviews
  * Create Reviews
   * As a logged in user, I want to be able to post a review
 	* I should only be able to post a review for an item I purchased
