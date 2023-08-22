@@ -74,13 +74,13 @@
 
 ## Shopping Cart
 
-## Reviews
-*Create Reviews
-  *As a logged in user, I want to be able to post a review
-	*I should only be able to post a review for an item I purchased
-	*I should not be able to leave a review on my own product
-	*I should not be able to leave a review on a product I already reviewed
-  *As a logged out user, I should not be able to post reviews
+* Reviews
+ * Create Reviews
+  * As a logged in user, I want to be able to post a review
+	* I should only be able to post a review for an item I purchased
+	* I should not be able to leave a review on my own product
+	* I should not be able to leave a review on a product I already reviewed
+  * As a logged out user, I should not be able to post reviews
 
 *View Reviews
   *As a logged in or logged out user, I want to be able to view a selection of the most recent reviews for a particular product on the product page
