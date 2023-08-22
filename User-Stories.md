@@ -52,20 +52,20 @@
     * I can view the Itsy products in order of most recent to least recent.
 
 * As a logged in or logged out user, I want to be able to view a specific Product and its associated Reviews and Favorites.
-  * When I'm on the `/products/:id` page:
+  * When I'm on the `/products/<int:id>` page:
     * I can view the content of the Product, as well as the associated Reviews and Favorites.
 
 ### Updating Products
 
 * As a logged in user, I want to be able to edit my Products by clicking an Edit button associated with the Product anywhere that Product appears.
-  * When I'm on the `/products`, `/products/:id`, or `/users/:id/products` pages:
+  * When I'm on the `/products`, `/products/<int:id>`, or `/users/<int:id>/products` pages:
     * I can click "Edit" to make permanent changes to Products I have posted.
       * So that I can fix any errors I make in my Products.
 
 ### Deleting Products
 
 * As a logged in user, I want to be able to delete my Products by clicking a Delete button associated with the Product anywhere that Product appears.
-  * When I'm on the `/products`, `/products/:id`, or `/users/:id/products` pages:
+  * When I'm on the `/products`, `/products/<int:id>`, or `/users/<int:id>/products` pages:
     * I can click "Delete" to permanently delete a Product I have posted.
       * So that when I realize I shouldn't have posted a Product, or decide to remove it from the Itsy website, I can easily remove it.
 
@@ -84,14 +84,14 @@
 
 *View Reviews
   *As a logged in or logged out user, I want to be able to view a selection of the most recent reviews for a particular product on the product page
-	*/products/:id
+	*/products/<int:id>
 	*So I can see other customer's thoughts on the product
   *when I'm on the /reviews page:
-	*/products/:id/reviews
+	*/products/<int:id>/reviews
 	*I can view the most recently posted reviews
 	*So I can see more than just the most recent reviews
   *As a logged in user, I should be able to see my own reviews in their own place
-	*/users/:id/reviews
+	*/users/<int:id>/reviews
 	*So I can read, update, or delete those reviews
 
 *Update Reviews
