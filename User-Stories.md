@@ -71,6 +71,31 @@
 
 ## Favorites
 
+### Create Favorites
+
+* As a logged in user, I want to be able to post new Favorites.
+  * When I’m on the `/product/<int :id>` page:
+    * I can Favorite a product.
+      * So that I can reference the product I’m interested in in the future.
+
+### Viewing Favorites
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Favorites.
+  * When I’m on the `/user/<int :id>/favorites` page:
+    * I can view all my Favorite products.
+      * So that I can see all the favorite product that I had favorite before.
+* As a logged in _or_ logged out user, I want to be able to view a specific Favorite product.
+  * When I’m on the `/product/<int :id>` page:
+    * I can view the detail of the Favorite product, as well as the associated product favorite numbers by all users.
+      * So that I can see how many people has like the product.
+
+### Deleting Favorites
+
+* As a logged in user, I want to be able to delete my Favorites by clicking a Delete button from my favorite list.
+  * When I’m on the `/user/<int :id>/favorites` page:
+    * I can click “Delete” to permanently delete a Favorite product that I had added before.
+      * So that when I am no longer interested in the product, I can easily remove it.
+
 
 ## Shopping Cart
 
