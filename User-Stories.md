@@ -77,34 +77,34 @@
 ## Reviews
  * Create Reviews
   * As a logged in user, I want to be able to post a review
-	* I should only be able to post a review for an item I purchased
-	* I should not be able to leave a review on my own product
-	* I should not be able to leave a review on a product I already reviewed
+    * I should only be able to post a review for an item I purchased
+    * I should not be able to leave a review on my own product
+    * I should not be able to leave a review on a product I already reviewed
   * As a logged out user, I should not be able to post reviews
 
 *View Reviews
   *As a logged in or logged out user, I want to be able to view a selection of the most recent reviews for a particular product on the product page
-	*/products/<int:id>
-	*So I can see other customer's thoughts on the product
+    */products/<int:id>
+    *So I can see other customer's thoughts on the product
   *when I'm on the /reviews page:
-	*/products/<int:id>/reviews
-	*I can view the most recently posted reviews
-	*So I can see more than just the most recent reviews
+    */products/<int:id>/reviews
+    *I can view the most recently posted reviews
+    *So I can see more than just the most recent reviews
   *As a logged in user, I should be able to see my own reviews in their own place
-	*/users/<int:id>/reviews
-	*So I can read, update, or delete those reviews
+    */users/<int:id>/reviews
+    *So I can read, update, or delete those reviews
 
 *Update Reviews
   *As a logged in user, I should be able to interact with my own reviews
-	*I should be able to click an edit button to update my reviews
-	*I want to be able to change the review itself or the number of stars
-	*I should not be able to edit reviews that weren't written by me
+    *I should be able to click an edit button to update my reviews
+     *I want to be able to change the review itself or the number of stars
+     *I should not be able to edit reviews that weren't written by me
   *As a logged out user, I should not be able to edit reviews
 
 *Delete Reviews
   *As a logged in user, I should be able to delete my own reviews
-	*I should be able to click a delete button to delete the review
-	*I should not be able to delete reviews I didn't write
+    *I should be able to click a delete button to delete the review
+    *I should not be able to delete reviews I didn't write
   *As a logged out user, I shouldn't be able to delete any reviews
 
 
