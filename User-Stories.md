@@ -74,25 +74,25 @@
 ### Create Favorites
 
 * As a logged in user, I want to be able to post new Favorites.
-  * When I’m on the `/product/<int :id>` page:
+  * When I’m on the `/product/<int:id>` page:
     * I can Favorite a product.
       * So that I can reference the product I’m interested in easily in the future.
 
 ### Viewing Favorites
 
 * As a logged in _or_ logged out user, I want to be able to view a specific product’s total favorites.
-  * When I’m on the `/product/<int :id>` page:
+  * When I’m on the `/product/<int:id>` page:
     * I can view the detail of the Favorite product, as well as the associated product favorite numbers by all users.
       * So that I can see how many people has like the product.
 * As a logged in user, I want to be able to view a selection of my Favorite products.
-  * When I’m on the `/user/<int :id>/favorites` page:
+  * When I’m on the `/user/<int:id>/favorites` page:
     * I can view all my Favorite products.
       * So that I can see all the favorite product that I had favorite before.
 
 ### Deleting Favorites
 
 * As a logged in user, I want to be able to delete my Favorites by clicking a Delete button from my favorite list.
-  * When I’m on the `/user/<int :id>/favorites` page:
+  * When I’m on the `/user/<int:id>/favorites` page:
     * I can click “Delete” to permanently delete a Favorite product that I had added before.
       * So that when I am no longer interested in the product, I can easily remove it.
 
@@ -119,7 +119,7 @@
 ### Updating Reviews
 
 * As a logged in user, I should be able to interact with my own reviews
-  * When I'm on the `/products/:id`, or `/users/:id/products` pages:
+  * When I'm on the `/products/<int:id>`, or `/users/<int:id>/products` pages:
     * I should be able to click an edit button to update my reviews
       * I want to be able to change the review itself or the number of stars
        * I should not be able to edit reviews that weren't written by me
@@ -128,6 +128,7 @@
 ### Deleting Reviews
 
 * As a logged in user, I should be able to delete my own reviews
+  * When I'm on the `/products/<int:id>`, or `/users/<int:id>/products` pages:
     * I should be able to click a delete button to delete the review
      * I should not be able to delete reviews I didn't write
       * So that when I realize I shouldn't have posted a Product, or decide to remove it from the Itsy website, I can easily remove it.
