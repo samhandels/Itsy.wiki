@@ -76,18 +76,18 @@
 * As a logged in user, I want to be able to post new Favorites.
   * When I’m on the `/product/<int :id>` page:
     * I can Favorite a product.
-      * So that I can reference the product I’m interested in in the future.
+      * So that I can reference the product I’m interested in easily in the future.
 
 ### Viewing Favorites
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Favorites.
-  * When I’m on the `/user/<int :id>/favorites` page:
-    * I can view all my Favorite products.
-      * So that I can see all the favorite product that I had favorite before.
-* As a logged in _or_ logged out user, I want to be able to view a specific Favorite product.
+* As a logged in _or_ logged out user, I want to be able to view a specific product’s total favorites.
   * When I’m on the `/product/<int :id>` page:
     * I can view the detail of the Favorite product, as well as the associated product favorite numbers by all users.
       * So that I can see how many people has like the product.
+* As a logged in user, I want to be able to view a selection of my Favorite products.
+  * When I’m on the `/user/<int :id>/favorites` page:
+    * I can view all my Favorite products.
+      * So that I can see all the favorite product that I had favorite before.
 
 ### Deleting Favorites
 
@@ -101,7 +101,7 @@
 
 ## Reviews
 
- ###Create Reviews
+###Create Reviews
 
   * As a logged in user, I want to be able to post a review
     * I should only be able to post a review for an item I purchased
