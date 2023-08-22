@@ -101,40 +101,36 @@
 
 ## Reviews
 
-###Create Reviews
+### Create Reviews
 
-  * As a logged in user, I want to be able to post a review
-    * I should only be able to post a review for an item I purchased
+* As a logged in user, I want to be able to post a review
+  * I should only be able to post a review for an item I purchased
     * I should not be able to leave a review on my own product
-    * I should not be able to leave a review on a product I already reviewed
-  * As a logged out user, I should not be able to post reviews
+      * I should not be able to leave a review on a product I already reviewed
+* As a logged out user, I should not be able to post reviews
 
-###View Reviews
+### View Reviews
 
-  *As a logged in or logged out user, I want to be able to view a selection of the most recent reviews for a particular product on the product page
-    */products/<int:id>
-    *So I can see other customer's thoughts on the product
-  *when I'm on the /reviews page:
-    */products/<int:id>/reviews
-    *I can view the most recently posted reviews
-    *So I can see more than just the most recent reviews
-  *As a logged in user, I should be able to see my own reviews in their own place
-    */users/<int:id>/reviews
-    *So I can read, update, or delete those reviews
+* As a logged in or logged out user, I want to be able to view a selection of the most recent reviews for a particular product on the product page
+  * When I'm on the /products/<int:id>
+    * I can view the Itsy reviews in order of most recent to least recent review
+* As a logged in or logged out user, on an individual product page, I want to be able to view all Reviews for that specific product
 
-###Update Reviews
+### Updating Reviews
 
-  *As a logged in user, I should be able to interact with my own reviews
-    *I should be able to click an edit button to update my reviews
-     *I want to be able to change the review itself or the number of stars
-     *I should not be able to edit reviews that weren't written by me
-  *As a logged out user, I should not be able to edit reviews
+* As a logged in user, I should be able to interact with my own reviews
+  * When I'm on the `/products/:id`, or `/users/:id/products` pages:
+    * I should be able to click an edit button to update my reviews
+      * I want to be able to change the review itself or the number of stars
+       * I should not be able to edit reviews that weren't written by me
+ *As a logged out user, I should not be able to edit reviews
 
-###Delete Reviews
+### Deleting Reviews
 
-  *As a logged in user, I should be able to delete my own reviews
-    *I should be able to click a delete button to delete the review
-    *I should not be able to delete reviews I didn't write
-  *As a logged out user, I shouldn't be able to delete any reviews
+* As a logged in user, I should be able to delete my own reviews
+    * I should be able to click a delete button to delete the review
+     * I should not be able to delete reviews I didn't write
+      * So that when I realize I shouldn't have posted a Product, or decide to remove it from the Itsy website, I can easily remove it.
+* As a logged out user, I shouldn't be able to delete any reviews
 
 
