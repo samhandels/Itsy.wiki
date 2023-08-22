@@ -36,20 +36,23 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
+
 ## Products
 
 ### Create Products
 
 * As a logged in user, I want to be able to create new Products.
   * When I'm on the `/new-product` page:
-    * I can write and submit a new Product.
+    * I can create and list a new Product.
       * So that I can promote my Products on Itsy.
 
 ### View Products
 
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Itsy Products.
   * When I'm on the `/products` page:
-    * I can view the Itsy products in order of most recent to least recent.
+    * I can view all products in order of most recent to least recent.
+  * When I'm on the `/products/categories/<type>` page:
+    * I can filter by product type.
 
 * As a logged in or logged out user, I want to be able to view a specific Product and its associated Reviews and Favorites.
   * When I'm on the `/products/<int:id>` page:
@@ -58,22 +61,24 @@
 ### Updating Products
 
 * As a logged in user, I want to be able to edit my Products by clicking an Edit button associated with the Product anywhere that Product appears.
-  * When I'm on the `/products`, `/products/<int:id>`, or `/users/<int:id>/products` pages:
+  * When I'm on the `/products/<int:id>` or `/users/<int:id>/products` pages:
     * I can click "Edit" to make permanent changes to Products I have posted.
       * So that I can fix any errors I make in my Products.
 
 ### Deleting Products
 
 * As a logged in user, I want to be able to delete my Products by clicking a Delete button associated with the Product anywhere that Product appears.
-  * When I'm on the `/products`, `/products/<int:id>`, or `/users/<int:id>/products` pages:
+  * When I'm on the `/products/<int:id>` or `/users/<int:id>/products` pages:
     * I can click "Delete" to permanently delete a Product I have posted.
       * So that when I realize I shouldn't have posted a Product, or decide to remove it from the Itsy website, I can easily remove it.
+      * I should expect a confirmation modal before my product is permanently deleted.
+
 
 ## Favorites
 
 ### Create Favorites
 
-* As a logged in user, I want to be able to post new Favorites.
+* As a logged in user, I want to be able to create Favorites list.
   * When I’m on the `/product/<int:id>` page:
     * I can Favorite a product.
       * So that I can reference the product I’m interested in easily in the future.
@@ -87,14 +92,14 @@
 * As a logged in user, I want to be able to view a selection of my Favorite products.
   * When I’m on the `/user/<int:id>/favorites` page:
     * I can view all my Favorite products.
-      * So that I can see all the favorite product that I had favorite before.
+      * So that I can see all the favorite product that I had favorited before.
 
-### Deleting Favorites
+### Updating Favorites
 
-* As a logged in user, I want to be able to delete my Favorites by clicking a Delete button from my favorite list.
+* As a logged in user, I want to be able to delete products from my Favorites by clicking a Delete button.
   * When I’m on the `/user/<int:id>/favorites` page:
-    * I can click “Delete” to permanently delete a Favorite product that I had added before.
-      * So that when I am no longer interested in the product, I can easily remove it.
+    * I can click “Delete” to permanently delete a product from my Favorites list that I had added before.
+      * So that when I am no longer interested in a product, I can easily remove it.
 
 
 ## Shopping Cart
@@ -106,11 +111,9 @@
   * The same Shopping Cart will persist throughout different sessions.
   * When I complete a purchase transaction, a new Shopping Cart will be created.
 
-
 ### View Shopping Cart
 
 * As a logged in user, I want to be able to view all the products in my current Shopping Cart.
-
 
 ### Updating Shopping Cart
 
@@ -123,11 +126,11 @@
     * I can remove a product.
   * I want to be able to complete the purchase transaction.
 
-
 ### Deleting Products
 
 * As a logged in user, I want to be able to delete my Shopping Cart.
   * If I don't like the products in my Shopping Cart, I want a button that will create a new Shopping Cart.
+
 
 ## Reviews
 
