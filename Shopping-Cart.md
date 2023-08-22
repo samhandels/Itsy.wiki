@@ -1,32 +1,31 @@
-## Products
+## Shopping Cart
 
-### Create Products
+### Creating a Shopping Cart
 
-* As a logged in user, I want to be able to create new Products.
-  * When I'm on the `/new-product` page:
-    * I can write and submit a new Product.
-      * So that I can promote my Products on Itsy.
+* As a logged in user, I want a Shopping Cart to always be available.
+  * A Shopping Cart will be created when I sign up as a user.
+  * The same Shopping Cart will persist throughout different sessions.
+  * When I complete a purchase transaction, a new Shopping Cart will be created.
 
-### View Products
 
-* As a logged in or logged out user, I want to be able to view a selection of the most recent Itsy Products.
-  * When I'm on the `/products` page:
-    * I can view the Itsy products in order of most recent to least recent.
+### View Shopping Cart
 
-* As a logged in or logged out user, I want to be able to view a specific Product and its associated Reviews and Favorites.
-  * When I'm on the `/products/:id` page:
-    * I can view the content of the Product, as well as the associated Reviews and Favorites.
+* As a logged in user, I want to be able to view all the products in my current Shopping Cart.
 
-### Updating Products
 
-* As a logged in user, I want to be able to edit my Products by clicking an Edit button associated with the Product anywhere that Product appears.
-  * When I'm on the `/products`, `/products/:id`, or `/users/:id/products` pages:
-    * I can click "Edit" to make permanent changes to Products I have posted.
-      * So that I can fix any errors I make in my Products.
+### Updating Shopping Cart
+
+* As a logged in user, I want to be able to edit my Shopping Cart.
+  * When I'm on the `/product/<int:id>` page: 
+    * I can add the product to my Shopping Cart.
+      * If the product is already in my cart, the quantity will update.
+  * When I'm on the `user/<int:id>/cart` page:
+    * I can update the quantity of a product.
+    * I can remove a product.
+  * I want to be able to complete the purchase transaction.
+
 
 ### Deleting Products
 
-* As a logged in user, I want to be able to delete my Products by clicking a Delete button associated with the Product anywhere that Product appears.
-  * When I'm on the `/products`, `/products/:id`, or `/users/:id/products` pages:
-    * I can click "Delete" to permanently delete a Product I have posted.
-      * So that when I realize I shouldn't have posted a Product, or decide to remove it from the Itsy website, I can easily remove it.
+* As a logged in user, I want to be able to delete my Shopping Cart.
+  * If I don't like the products in my Shopping Cart, I want a button that will create a new Shopping Cart.
