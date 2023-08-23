@@ -126,7 +126,7 @@
     * I can remove a product.
   * I want to be able to complete the purchase transaction.
 
-### Deleting Products
+### Deleting Shopping Cart
 
 * As a logged in user, I want to be able to delete my Shopping Cart.
   * If I don't like the products in my Shopping Cart, I want a button that will create a new Shopping Cart.
