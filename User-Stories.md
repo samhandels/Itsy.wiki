@@ -73,7 +73,7 @@
       * So that when I realize I shouldn't have posted a Product, or decide to remove it from the Itsy website, I can easily remove it.
       * I should expect a confirmation modal before my product is permanently deleted.
 
-
+##
 ## Favorites
 
 ### Create Favorites
@@ -101,7 +101,7 @@
     * I can click “Delete” to permanently delete a product from my Favorites list that I had added before.
       * So that when I am no longer interested in a product, I can easily remove it.
 
-
+##
 ## Shopping Cart
 
 ### Creating a Shopping Cart
@@ -131,7 +131,7 @@
 * As a logged in user, I want to be able to delete my Shopping Cart.
   * If I don't like the products in my Shopping Cart, I want a button that will create a new Shopping Cart.
 
-
+##
 ## Reviews
 
 ### Create Reviews
